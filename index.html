@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIMA Informatika – Pendaftaran Anggota Baru</title>
+<meta name="description" content="Daftar menjadi anggota baru HIMA Informatika.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#beranda"><span class="logo" aria-hidden="true">&lt;/&gt;</span> HIMA Informatika</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#beranda">Beranda</a><a href="#kegiatan">Kegiatan</a><a href="#tujuan">Tujuan</a><a href="#daftar">Pendaftaran</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <div class="wrap">
+      <h1>Bangun karya, bangun jaringan.</h1>
+      <p>HIMA Informatika adalah wadah mahasiswa Fakultas Ilmu Komputer untuk belajar bersama, berkarya, dan berkontribusi. Pendaftaran anggota baru periode 2026/2027 dibuka.</p>
+      <a class="btn" href="#daftar">Daftar sekarang</a>
+    </div>
+  </section>
+
+  <section class="wrap" id="kegiatan">
+    <h2>Kegiatan kami</h2>
+    <div class="grid">
+      <article><h3>Workshop Pemrograman</h3><p>Pelatihan web, mobile, dan data setiap bulan bersama mentor dari industri.</p></article>
+      <article><h3>Hackathon Internal</h3><p>Lomba membuat aplikasi dalam 24 jam untuk melatih kerja tim.</p></article>
+      <article><h3>Seminar Karier</h3><p>Diskusi bersama alumni tentang magang, portofolio, dan dunia kerja.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="tujuan">
+    <h2>Tujuan organisasi</h2>
+    <ul class="goals">
+      <li>Mengembangkan kompetensi teknis dan soft skill anggota.</li>
+      <li>Menjadi ruang kolaborasi antar angkatan dan program studi.</li>
+      <li>Menghasilkan karya dan prestasi yang bermanfaat bagi kampus dan masyarakat.</li>
+    </ul>
+  </section>
+
+  <section class="wrap form-section" id="daftar">
+    <h2>Formulir pendaftaran</h2>
+    <div id="notif" class="notif" role="status" aria-live="polite" hidden></div>
+    <form id="formDaftar" novalidate>
+      <div class="form-group">
+        <label for="nama">Nama lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" autocomplete="name">
+        <small class="error" id="err-nama"></small>
+      </div>
+      <div class="form-group">
+        <label for="nim">NIM</label>
+        <input type="text" id="nim" name="nim" inputmode="numeric" placeholder="Contoh: 2410512001">
+        <small class="error" id="err-nim"></small>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nama@mail.com" autocomplete="email">
+        <small class="error" id="err-email"></small>
+      </div>
+      <div class="form-group">
+        <label for="prodi">Program studi</label>
+        <select id="prodi" name="prodi">
+          <option value="">-- Pilih program studi --</option>
+          <option>Informatika</option><option>Sistem Informasi</option>
+          <option>Teknik Komputer</option><option>Sains Data</option>
+        </select>
+        <small class="error" id="err-prodi"></small>
+      </div>
+      <div class="form-group full">
+        <label for="alasan">Alasan bergabung</label>
+        <textarea id="alasan" name="alasan" rows="4" placeholder="Tuliskan alasan Anda ingin bergabung (min. 20 karakter)"></textarea>
+        <small class="error" id="err-alasan"></small>
+      </div>
+      <button type="submit" class="btn full" id="btnDaftar">Daftar</button>
+    </form>
+
+    <div id="daftarWrap" class="list-wrap" hidden>
+      <h3>Pendaftar tercatat di browser ini (<span id="jumlah">0</span>)</h3>
+      <ul id="daftarList"></ul>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 HIMA Informatika · hima@kampus.ac.id</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
